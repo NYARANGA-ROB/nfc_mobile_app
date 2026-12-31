@@ -3,7 +3,6 @@
 //
 
 // clang-format off
-
 #import "GeneratedPluginRegistrant.h"
 
 #if __has_include(<nfc_manager/NfcManagerPlugin.h>)
