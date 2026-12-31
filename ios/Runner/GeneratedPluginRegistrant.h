@@ -1,7 +1,6 @@
 //
 //  Generated file. Do not edit.
 //
-
 // clang-format off
 
 #ifndef GeneratedPluginRegistrant_h
